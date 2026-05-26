@@ -1,0 +1,17 @@
+
+> @africa-hms/api@1.0.0 dev
+> tsx watch src/server.ts
+
+Africa HMS API listening on http://localhost:4000
+[0mGET /health [32m200[0m 5.496 ms - 38[0m
+[0mGET /health [32m200[0m 0.758 ms - 38[0m
+[0mGET /favicon.ico [33m404[0m 3.765 ms - 150[0m
+[0mGET /health [36m304[0m 1.131 ms - -[0m
+[0mGET /health [36m304[0m 0.809 ms - -[0m
+[0mGET /api/v1 [33m401[0m 1.877 ms - 66[0m
+[0mGET /favicon.ico [33m404[0m 0.885 ms - 150[0m
+[0mGET /api/v1 [33m401[0m 1.196 ms - 66[0m
+[0mGET / [33m404[0m 0.820 ms - 139[0m
+[0mGET /health [36m304[0m 11.308 ms - -[0m
+[0mGET /api/v1/reports/export.csv [33m401[0m 7.026 ms - 66[0m
+[0mGET /api/v1/reports/export.csv [33m401[0m 1.311 ms - 66[0m

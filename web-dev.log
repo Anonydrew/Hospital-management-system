@@ -1,0 +1,60 @@
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · typedRoutes
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 10.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 15.2s (511 modules)
+ GET / 200 in 15729ms
+ GET / 200 in 82ms
+ GET / 200 in 59ms
+ GET / 200 in 52ms
+ GET / 200 in 56ms
+ GET / 200 in 63ms
+ GET / 200 in 58ms
+ GET / 200 in 52ms
+ GET / 200 in 70ms
+ GET / 200 in 277ms
+ ✓ Compiled in 2.4s (557 modules)
+ ✓ Compiled in 340ms (557 modules)
+ ○ Compiling /billing ...
+ ✓ Compiled /billing in 1056ms (563 modules)
+ GET /pharmacy 200 in 1373ms
+ GET /billing 200 in 1377ms
+ GET /patients 200 in 1397ms
+ GET /appointments 200 in 1414ms
+ ✓ Compiled /staff in 408ms (567 modules)
+ GET /staff 200 in 583ms
+ GET / 200 in 141ms
+ GET / 200 in 86ms
+ ✓ Compiled in 1347ms (581 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 13.4s (818 modules)
+ GET /billing 200 in 208ms
+ ✓ Compiled in 1426ms (833 modules)
+ ✓ Compiled in 901ms (837 modules)
+ GET /billing 200 in 164ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 669ms (831 modules)
+ GET /billing 200 in 864ms
+ GET /staff 200 in 870ms
+ GET /appointments 200 in 874ms
+ GET /login 200 in 921ms
+ ✓ Compiled /pharmacy in 336ms (840 modules)
+ GET /pharmacy 200 in 483ms
+ GET /billing 200 in 61ms
+ GET /billing 200 in 51ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 746ms (836 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1011ms
+ ✓ Compiled /appointments in 217ms (362 modules)
+ GET / 200 in 579ms
+ GET / 200 in 74ms
